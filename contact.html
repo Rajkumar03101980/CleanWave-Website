@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact CleanWave – Smart Cleaning Solutions for product enquiries, wholesale pricing, or customer support.">
+  <title>CleanWave – Smart Cleaning Solutions | Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       HEADER & NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="CleanWave Home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#0B63CE"/>
+          <path d="M8 20C11.5 16.5 15 16.5 18.5 20C22 23.5 25.5 23.5 29 20" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M8 14C11.5 10.5 15 10.5 18.5 14C22 17.5 25.5 17.5 29 14" stroke="#86EFAC" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="26.5" cy="25.5" r="2.2" fill="#86EFAC"/>
+        </svg>
+        <div>
+          Clean<span>Wave</span>
+          <small class="brand-tagline">Smart Cleaning Solutions</small>
+        </div>
+      </a>
+
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="products.html" class="nav-link">Our Products</a>
+        <a href="contact.html" class="nav-link active">Contact Us</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         PAGE BANNER
+         =================================================================== -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Contact Us</h1>
+        <p>
+          Have a question about our liquid detergents, bulk orders, or retail partnerships? Send us
+          a message or connect via WhatsApp.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         CONTACT INFORMATION & VALIDATED FORM
+         =================================================================== -->
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Left Column: Direct Contact Details & WhatsApp -->
+        <aside class="contact-info-card">
+          <span class="section-badge">Get in Touch</span>
+          <h2>CleanWave Customer Desk</h2>
+          <p>
+            Our support team is happy to share product specification sheets, distributor pricing,
+            and usage tips.
+          </p>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <div class="contact-icon" aria-hidden="true">&#128205;</div>
+              <div>
+                <strong>Office Location</strong>
+                <span>120 Harbor View Park, Suite 4B (Sample Address)</span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon" aria-hidden="true">&#9993;</div>
+              <div>
+                <strong>Email Address</strong>
+                <span>hello@cleanwave-example.com</span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon" aria-hidden="true">&#128222;</div>
+              <div>
+                <strong>Phone (Placeholder)</strong>
+                <span>+1 (555) 019-9000</span>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-icon" aria-hidden="true">&#128338;</div>
+              <div>
+                <strong>Business Hours</strong>
+                <span>Mon – Sat: 9:00 AM – 6:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Clearly marked placeholder WhatsApp enquiry button -->
+          <a
+            href="https://wa.me/15550199000?text=Hello%20CleanWave%2C%20I%20would%20like%20to%20enquire%20about%20your%20liquid%20cleaning%20products."
+            class="btn btn-whatsapp"
+            style="width: 100%;"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Enquire via WhatsApp (+1-555-0199-000 Placeholder)
+          </a>
+
+          <div class="placeholder-note">
+            <strong>Placeholder Notice:</strong> The WhatsApp link above uses a sample placeholder
+            phone number (<code>+1-555-0199-000</code>). Update
+            <code>WHATSAPP_PLACEHOLDER_NUMBER</code> in <code>script.js</code> and the link
+            attributes before publishing live.
+          </div>
+        </aside>
+
+        <!-- Right Column: Frontend Validated Contact Form -->
+        <div class="contact-form-card">
+          <span class="section-badge">Enquiry Form</span>
+          <h2>Send Us a Message</h2>
+          <p style="margin-bottom: 22px;">
+            Fill in your details below. JavaScript validates every field before confirming.
+          </p>
+
+          <!-- novalidate lets our custom script.js validation handle and display clean errors -->
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="fullName">
+                Full Name <span class="required-star">*</span>
+              </label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                class="form-control"
+                placeholder="e.g., Priya Sharma"
+                autocomplete="name"
+                required
+              >
+              <div id="nameError" class="error-text" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">
+                Email Address <span class="required-star">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-control"
+                placeholder="e.g., you@example.com"
+                autocomplete="email"
+                required
+              >
+              <div id="emailError" class="error-text" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">
+                Phone Number <span class="required-star">*</span>
+              </label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                class="form-control"
+                placeholder="e.g., +1 555 019 9000"
+                autocomplete="tel"
+                required
+              >
+              <div id="phoneError" class="error-text" role="alert"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">
+                Message / Product Enquiry <span class="required-star">*</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                class="form-control"
+                placeholder="Tell us which CleanWave products or pack sizes you are interested in..."
+                required
+              ></textarea>
+              <div id="messageError" class="error-text" role="alert"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Validate &amp; Submit Enquiry
+            </button>
+
+            <!-- Live Validation Feedback Box -->
+            <div id="formFeedback" class="form-feedback" aria-live="polite"></div>
+
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 14px;">
+              <strong>Frontend Demo Note:</strong> This is a static frontend-only website; form
+              submissions are validated locally in your browser and are not sent to or stored on a
+              backend server.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">CleanWave</div>
+        <p>
+          Smart Cleaning Solutions crafted with plant-derived surfactants for cleaner homes,
+          brighter fabrics, and greener tomorrow.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Our Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Our Products</h3>
+        <ul class="footer-links">
+          <li><a href="products.html#laundry-detergent">Liquid Laundry Detergent</a></li>
+          <li><a href="products.html#dishwash-gel">Bio-Active Dishwash Gel</a></li>
+          <li><a href="products.html#surface-cleaner">Multi-Surface Disinfectant</a></li>
+          <li><a href="products.html#fabric-softener">Eco Fabric Softener</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact Details</h3>
+        <ul class="footer-links">
+          <li>120 Harbor View Park, Suite 4B (Sample Address)</li>
+          <li>Email: hello@cleanwave-example.com</li>
+          <li>Phone: +1 (555) 019-9000 (Placeholder)</li>
+          <li>
+            <a
+              href="https://wa.me/15550199000?text=Hello%20CleanWave%2C%20I%20have%20a%20product%20enquiry."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat on WhatsApp (Placeholder)
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 CleanWave – Smart Cleaning Solutions. All rights reserved.</span>
+      <span>Frontend Educational Project &bull; HTML5, CSS3 &amp; Vanilla JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

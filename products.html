@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse CleanWave's range of liquid laundry detergents, bio-active dishwash gels, multi-surface disinfectants, and eco fabric softeners.">
+  <title>CleanWave – Smart Cleaning Solutions | Our Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =====================================================================
+       HEADER & NAVIGATION BAR
+       ===================================================================== -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="CleanWave Home">
+        <svg width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#0B63CE"/>
+          <path d="M8 20C11.5 16.5 15 16.5 18.5 20C22 23.5 25.5 23.5 29 20" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round"/>
+          <path d="M8 14C11.5 10.5 15 10.5 18.5 14C22 17.5 25.5 17.5 29 14" stroke="#86EFAC" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="26.5" cy="25.5" r="2.2" fill="#86EFAC"/>
+        </svg>
+        <div>
+          Clean<span>Wave</span>
+          <small class="brand-tagline">Smart Cleaning Solutions</small>
+        </div>
+      </a>
+
+      <button
+        id="navToggle"
+        class="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="products.html" class="nav-link active">Our Products</a>
+        <a href="contact.html" class="nav-link">Contact Us</a>
+        <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Enquire Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================
+         PAGE BANNER
+         =================================================================== -->
+    <section class="page-banner">
+      <div class="container">
+        <h1>Our Smart Cleaning Products</h1>
+        <p>
+          Concentrated, biodegradable liquid formulas crafted for spotless laundry, sparkling
+          dishes, and sanitized surfaces.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         PRODUCTS CATALOGUE WITH CATEGORY FILTERS
+         =================================================================== -->
+    <section class="section">
+      <div class="container">
+        <!-- Category Filter Buttons (Controlled by initProductFilters in script.js) -->
+        <div class="filter-bar" role="group" aria-label="Filter products by category">
+          <button type="button" class="filter-btn active" data-filter="all">All Products</button>
+          <button type="button" class="filter-btn" data-filter="laundry">Laundry Care</button>
+          <button type="button" class="filter-btn" data-filter="kitchen">Kitchen &amp; Dish</button>
+          <button type="button" class="filter-btn" data-filter="surface">Surface Hygiene</button>
+        </div>
+
+        <div class="products-grid">
+          <!-- Product 1: Liquid Laundry Detergent -->
+          <article class="product-card" id="laundry-detergent" data-category="laundry">
+            <div class="product-image-wrap">
+              <span class="product-tag">Best Seller</span>
+              <img
+                src="images/product-laundry.jpg"
+                alt="CleanWave Smart Liquid Laundry Detergent bottle"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">Laundry Care &bull; 1L / 2L / 5L</div>
+              <h2 class="product-title">Smart Liquid Laundry Detergent</h2>
+              <p class="product-desc">
+                High-efficiency bio-enzyme liquid detergent that dissolves rapidly in cold or warm
+                water, lifting stubborn collar grime and oil stains without fading colors.
+              </p>
+              <ul class="product-highlights">
+                <li>&bull; Suitable for front-load, top-load &amp; hand wash</li>
+                <li>&bull; Zero harsh phosphates or optical brighteners</li>
+                <li>&bull; Crisp ocean-fresh scent</li>
+              </ul>
+              <div class="product-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm enquire-btn"
+                  data-product="Smart Liquid Laundry Detergent"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  href="https://wa.me/15550199000?text=Hello%20CleanWave%2C%20I%20would%20like%20to%20enquire%20about%20Smart%20Liquid%20Laundry%20Detergent."
+                  class="btn btn-whatsapp btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Bio-Active Dishwash Gel -->
+          <article class="product-card" id="dishwash-gel" data-category="kitchen">
+            <div class="product-image-wrap">
+              <span class="product-tag">Plant-Based</span>
+              <img
+                src="images/product-dishwash.jpg"
+                alt="CleanWave Bio-Active Dishwash Gel bottle"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">Kitchen &amp; Dish &bull; 500ml / 1L</div>
+              <h2 class="product-title">Bio-Active Dishwash Gel</h2>
+              <p class="product-desc">
+                Concentrated, pH-balanced dishwashing liquid that cuts through baked-on grease
+                instantly while rinsing clean without residue on steel, ceramic, or glass.
+              </p>
+              <ul class="product-highlights">
+                <li>&bull; Just one drop cleans a full sink of dishes</li>
+                <li>&bull; Infused with natural aloe &amp; citrus extracts</li>
+                <li>&bull; Gentle on hands for daily washing</li>
+              </ul>
+              <div class="product-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm enquire-btn"
+                  data-product="Bio-Active Dishwash Gel"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  href="https://wa.me/15550199000?text=Hello%20CleanWave%2C%20I%20would%20like%20to%20enquire%20about%20Bio-Active%20Dishwash%20Gel."
+                  class="btn btn-whatsapp btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: Multi-Surface Disinfectant Spray -->
+          <article class="product-card" id="surface-cleaner" data-category="surface">
+            <div class="product-image-wrap">
+              <span class="product-tag">Quick Action</span>
+              <img
+                src="images/product-surface.jpg"
+                alt="CleanWave Multi-Surface Disinfectant Spray bottle"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">Surface Hygiene &bull; 750ml / 5L Refill</div>
+              <h2 class="product-title">Multi-Surface Disinfectant Spray</h2>
+              <p class="product-desc">
+                Ready-to-use liquid surface cleaner and sanitizer engineered for kitchen
+                countertops, dining tables, glass, chrome fixtures, and office desks.
+              </p>
+              <ul class="product-highlights">
+                <li>&bull; Streak-free, quick-drying finish</li>
+                <li>&bull; Neutralizes everyday odors on contact</li>
+                <li>&bull; Non-corrosive on sealed stone &amp; steel</li>
+              </ul>
+              <div class="product-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm enquire-btn"
+                  data-product="Multi-Surface Disinfectant Spray"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  href="https://wa.me/15550199000?text=Hello%20CleanWave%2C%20I%20would%20like%20to%20enquire%20about%20Multi-Surface%20Disinfectant%20Spray."
+                  class="btn btn-whatsapp btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4: Eco Fabric Softener -->
+          <article class="product-card" id="fabric-softener" data-category="laundry">
+            <div class="product-image-wrap">
+              <span class="product-tag">Fresh Linen</span>
+              <img
+                src="images/product-fabric.jpg"
+                alt="CleanWave Eco Fabric Softener bottle"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">Laundry Care &bull; 1L / 2L</div>
+              <h2 class="product-title">Eco Fabric Softener</h2>
+              <p class="product-desc">
+                Plant-derived fabric conditioner that smooths cotton and synthetic fibers, reduces
+                static cling, makes ironing effortless, and locks in lasting softness.
+              </p>
+              <ul class="product-highlights">
+                <li>&bull; Safe for baby clothes and sensitive skin</li>
+                <li>&bull; Prevents pilling and preserves fabric elasticity</li>
+                <li>&bull; Botanical breeze fragrance</li>
+              </ul>
+              <div class="product-actions">
+                <button
+                  type="button"
+                  class="btn btn-primary btn-sm enquire-btn"
+                  data-product="Eco Fabric Softener"
+                >
+                  Enquire Now
+                </button>
+                <a
+                  href="https://wa.me/15550199000?text=Hello%20CleanWave%2C%20I%20would%20like%20to%20enquire%20about%20Eco%20Fabric%20Softener."
+                  class="btn btn-whatsapp btn-sm"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         BULK & DISTRIBUTOR CTA BANNER
+         =================================================================== -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Looking for 5L Commercial Cans or Custom Bundles?</h2>
+            <p>
+              We supply hotels, restaurants, laundromats, and retail partners with reliable bulk
+              liquid cleaning packs.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <a href="contact.html?product=Bulk%20Commercial%20Cleaning%20Supply" class="btn btn-outline">
+              Request Bulk Pricing
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       QUICK ENQUIRY MODAL
+       ===================================================================== -->
+  <div id="enquiryModal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button id="modalCloseBtn" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <h2 id="modalTitle" class="modal-title">Product Enquiry</h2>
+      <div id="modalProductName" class="modal-product-pill">CleanWave Product</div>
+      <p>
+        Select an enquiry option below. Our contact form will automatically include this product
+        name so you do not have to retype it.
+      </p>
+      <div class="modal-actions">
+        <a id="modalContactLink" href="contact.html" class="btn btn-primary">
+          Open Pre-Filled Contact Form
+        </a>
+        <a
+          id="modalWhatsappLink"
+          href="https://wa.me/15550199000"
+          class="btn btn-whatsapp"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Enquire on WhatsApp (Placeholder)
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">CleanWave</div>
+        <p>
+          Smart Cleaning Solutions crafted with plant-derived surfactants for cleaner homes,
+          brighter fabrics, and greener tomorrow.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Our Products</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Our Products</h3>
+        <ul class="footer-links">
+          <li><a href="products.html#laundry-detergent">Liquid Laundry Detergent</a></li>
+          <li><a href="products.html#dishwash-gel">Bio-Active Dishwash Gel</a></li>
+          <li><a href="products.html#surface-cleaner">Multi-Surface Disinfectant</a></li>
+          <li><a href="products.html#fabric-softener">Eco Fabric Softener</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact Details</h3>
+        <ul class="footer-links">
+          <li>120 Harbor View Park, Suite 4B (Sample Address)</li>
+          <li>Email: hello@cleanwave-example.com</li>
+          <li>Phone: +1 (555) 019-9000 (Placeholder)</li>
+          <li>
+            <a
+              href="https://wa.me/15550199000?text=Hello%20CleanWave%2C%20I%20have%20a%20product%20enquiry."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat on WhatsApp (Placeholder)
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 CleanWave – Smart Cleaning Solutions. All rights reserved.</span>
+      <span>Frontend Educational Project &bull; HTML5, CSS3 &amp; Vanilla JS</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
